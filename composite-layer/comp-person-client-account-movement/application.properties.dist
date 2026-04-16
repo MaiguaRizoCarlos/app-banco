@@ -1,0 +1,13 @@
+aplicacion.nombre=comp-person-client-account-movement
+server.port=${port:8082}
+path.webservice=api
+
+kafka.ms.topic-sync-sufijo=
+kafka.ms.topic-asyn-sufijo=
+spring.kafka.bootstrap-servers=localhost:9092
+logging.level.org.apache.kafka.clients.admin.AdminClientConfig=ERROR
+kafka.client.topic.map={ 'person-client' : 'personClientAsync', 'account-movement' : 'accountMovementAsync'}
+
+grpc.client.timeout.idle=5
+grpc.client.timeout.deadline-after=60
+grpc.client-server.map={'person-client':'dns:///localhost:9090', 'account-movement':'dns:///localhost:9091'}
